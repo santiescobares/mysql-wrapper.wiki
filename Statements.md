@@ -17,6 +17,15 @@ Statement.create()
 Deleting a user
 ```java
 Statement.create()
+        .deleteFrom(Tables.USERS)
+        .where()
+        .equals(UserColumns.ID)
+        .replacements(1)
+        .executeUpdate();
+```
+Updating a user
+```java
+Statement.create()
         .update(Tables.USERS)
         .set(UserColumns.PASSWORD)
         .where()
