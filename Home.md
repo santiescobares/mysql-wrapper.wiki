@@ -4,3 +4,4 @@ This library will allow you to create, connect, and perform a variety of SQL sta
 # Dependencies
 - Java 11+
 - HikariCP
+- MySQL Connector & SLF4J (required by HikariCP)
