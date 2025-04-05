@@ -1,5 +1,5 @@
 Once we already set up a database instance and we already created some tables, we are ready to start creating `Statement`s for different SQL operations. Structure is similar to all previous objects and methods are strictly related to SQL syntaxes.
-In this wiki, only a few examples will be provided, but there may be more methods to use in your statements.
+In this wiki, only a few examples will be provided, but there may be more methods to use for your statements.
 
 Creating a user
 ```java
