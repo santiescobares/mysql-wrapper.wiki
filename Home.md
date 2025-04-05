@@ -5,3 +5,4 @@ This library will allow you to create, connect, and perform a variety of SQL sta
 - Java 11+
 - HikariCP
 - MySQL Connector & SLF4J (required by HikariCP)
+- Lombok (Optional for avoiding boilerplate getters and constructors)
